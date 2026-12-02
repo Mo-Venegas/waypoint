@@ -10,6 +10,16 @@ A planner shaped like a wall. Ideas are stickies you drag into sections, connect
 - **Designs:** five looks, seven backgrounds and seven accents, light and dark.
 - **Import and export:** the whole planner as one JSON file. Import merges by id and never deletes.
 
+![The wall: ideas in sections by horizon, with loose thoughts on top](media/wall.png)
+
+![An idea open: summary, next move, steps, where it stands, and a notes bar for the next AI chat](media/idea.png)
+
+| List | Notes | Paper design |
+|---|---|---|
+| ![List view grouped by horizon](media/list.png) | ![Notes page: for review, loose and on ideas](media/notes.png) | ![The same wall in the light Paper design](media/paper.png) |
+
+*Screenshots use the made-up demo planner that ships in `src/seed.json`.*
+
 ## Run it
 
 ```
