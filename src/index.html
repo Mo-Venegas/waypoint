@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<!--
+  AI READING THIS: this file is only the app shell. Do not read app.js or app.css.
+  Read AI-START.md from this artifact (read_file, path "AI-START.md"). It tells you how to load
+  one card, its pages and its notes from the artifact's database, and how to write results back.
+-->
+<html lang="en" data-style="terminal" data-base="night" data-accent="periwinkle" data-density="m">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="top" id="top">
+<header class="mast"><div class="mast-in">
+  <div class="brand"><small id="appname">Waypoint</small><h1 id="wsname">Planner</h1></div>
+  <p class="sub" id="sub"></p>
+  <form class="cap" id="capform" autocomplete="off">
+    <input id="cap" type="text" placeholder="Jot a thought, then Enter…" aria-label="Jot a loose thought onto the wall">
+    <button class="btn" type="submit">Add</button>
+  </form>
+</div></header>
+<div class="banner" id="banner"></div>
+<div class="bar">
+  <div class="seg" id="views"></div>
+  <div class="filt" id="tools"><span class="filt" id="toolsA"></span><span class="filt" id="toolsB"></span></div>
+  <div class="nbw" id="nbar"></div>
+  <span class="sp"></span>
+  <div class="filt">
+    <button class="btn pri" data-act="newcard">+ Idea</button>
+    <button class="btn" data-act="spark" title="A random question to get unstuck">Spark</button>
+    <div class="menuwrap">
+      <button class="btn" data-act="menu" aria-haspopup="true">Design ▾</button>
+      <div class="menu" id="menu"></div>
+    </div>
+    <button class="btn" data-act="help" title="How this works" aria-label="How this works">?</button>
+    <button class="btn" data-act="settings">Settings</button>
+  </div>
+</div>
+</div>
+<div class="shell">
+  <main id="out"><p class="empty">Loading…</p></main>
+  <aside id="side" aria-label="Details"></aside>
+</div>
+<div class="modal" id="modal" aria-hidden="true"></div>
+<div class="toast" id="toast"><span id="toastmsg"></span><button id="toastundo" data-act="undo">Undo</button></div>
+<input type="file" id="importfile" accept=".json,application/json" hidden>
+<script src="app.js"></script>
+</body>
+</html>
